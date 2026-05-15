@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+aiogram
+sqlalchemy[asyncio]
+asyncpg
+pydantic-settings
+python-dotenv
+cryptography
+redis
+celery
+python-multipart
+httpx
